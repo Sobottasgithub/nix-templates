@@ -46,7 +46,7 @@
       devShells.${system}.default =
         let
           devPackages = packagesList ++ [
-           pkgs.bridge-utils
+           pkgs.iproute2
            pkgs.clang-tools
 
            pkgs.man-db
